@@ -1,0 +1,92 @@
+body{
+    background-color: hsl(30, 38%, 92%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+.card{
+    display: flex;
+    background-color: hsl(0, 0%, 100%);
+    width: 600px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+picture{
+    width: 55%;
+}
+.content{
+    width: 45%;
+    padding: 32px;
+}
+.chanel{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.title{
+    font-size: 2rem;
+    line-height: 1;
+    font-family: "Fraunces", serif;
+    font-weight: 700;
+}
+.perfume{
+    margin-top: 5px;
+    font-size: 0.75rem;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    font-family: "Montserrat", sans-serif;
+    color:hsl(228, 12%, 48%);
+}
+.description{
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.6;
+    color:hsl(228, 12%, 48%);
+    font-size: 14px;
+}
+.price{
+    display: flex;
+    align-items: center;
+    gap:16px;
+    margin-bottom: 20px;
+}
+.now{
+    font-family: "Fraunces", serif;
+    font-size: 2rem;
+    color: hsl(158, 36%, 37%);
+}
+.b4{
+    font-family: "Montserrat", sans-serif;
+    text-decoration: line-through;
+    color: gray;
+}
+.cart{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: hsl(158, 36%, 37%);
+    color: white;
+    font-weight: 700;
+}
+.cart:hover{
+    background-color: hsl(158, 42%, 18%);
+}
+@media(max-width:768px){
+    .card{
+        flex-direction: column;
+        width: 350px;
+    }
+
+    picture{
+        width: 100%;
+    }
+
+    .content{
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
